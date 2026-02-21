@@ -1,27 +1,33 @@
 # 📄 RAG Q&A with Research Papers
 
+## 🚀 Live Demo
+
+👉 **Streamlit App:** https://rag-research-paper.streamlit.app/
+
+---
+
 ## 🚀 Overview
 
-This project is a **Retrieval-Augmented Generation (RAG) Question & Answer system** built using **LangChain, Streamlit, and FAISS**. It allows users to upload research papers, generate embeddings, and ask natural language questions. The application retrieves relevant document context and produces accurate answers using Large Language Models.
+This project is a **Retrieval-Augmented Generation (RAG) Question & Answer system** built using **LangChain, Streamlit, and FAISS**. It enables users to explore research papers interactively by generating embeddings and asking natural language questions. The system retrieves relevant document context and produces accurate responses using Large Language Models.
 
 ---
 
 ## ✨ Features
 
-* 📑 Upload and process research papers (PDF)
-* 🔎 Semantic document chunking and embedding generation
-* 🧠 FAISS vector database for fast similarity search
-* 💬 Natural language question answering over documents
-* ⚡ Interactive Streamlit UI
-* 🔗 Support for Groq/OpenAI chat models
+* 📑 Research paper PDF processing
+* 🔎 Semantic chunking and embedding generation
+* 🧠 FAISS vector database for similarity search
+* 💬 Natural language Q&A over documents
+* ⚡ Interactive Streamlit interface
+* 🔗 Groq / OpenAI LLM integration
 
 ---
 
 ## 🏗️ Tech Stack
 
 * **Frontend:** Streamlit
-* **LLM Framework:** LangChain
-* **Vector Store:** FAISS
+* **Framework:** LangChain
+* **Vector Database:** FAISS
 * **Embeddings:** OpenAI / HuggingFace
 * **LLM Providers:** Groq / OpenAI
 * **Language:** Python
@@ -33,10 +39,10 @@ This project is a **Retrieval-Augmented Generation (RAG) Question & Answer syste
 ```
 RAG-Q&A/
 │
-├── research-paper/        # PDF research documents
+├── research-paper/        # Research PDFs
 ├── app.py                 # Streamlit application
 ├── requirements.txt       # Dependencies
-├── .env                   # API keys (not pushed)
+├── .env                   # API keys (ignored)
 ├── .gitignore
 └── README.md
 ```
@@ -56,7 +62,7 @@ cd RAG-ChatBot
 
 ```bash
 python -m venv venv
-venv\Scripts\activate   # Windows
+venv\Scripts\activate
 ```
 
 ### 3️⃣ Install dependencies
@@ -76,7 +82,7 @@ GROQ_API_KEY=your_key
 
 ---
 
-## ▶️ Run Application
+## ▶️ Run Locally
 
 ```bash
 streamlit run app.py
@@ -84,39 +90,39 @@ streamlit run app.py
 
 ---
 
-## 🧪 How to Use
+## 🧪 Usage
 
-1. Place research PDFs inside **research-paper/** folder
-2. Click **Document Embedding** to build vector DB
+1. Add research papers to **research-paper/** folder
+2. Click **Document Embedding** to create vector database
 3. Enter your question
-4. Get contextual answers from papers
+4. Receive contextual answers from papers
 
 ---
 
 ## 🎯 Use Cases
 
-* Research paper exploration
-* Academic study assistant
+* Research assistant
+* Academic knowledge exploration
 * Document intelligence systems
-* Knowledge base Q&A applications
+* Personal knowledge base chatbot
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Enhancements
 
-* Multi-document upload via UI
-* Chat history memory
-* Hybrid search (BM25 + vector)
-* Cloud vector DB integration
+* Multi-file upload via UI
+* Conversational memory
+* Hybrid retrieval search
 * Citation highlighting
+* Cloud vector DB support
 
 ---
 
 ## 👤 Author
 
 **Ojas Wankhede**
-B.Tech Computer Science Student | AI & Agentic Systems Enthusiast
+B.Tech Computer Science | AI Agents & MLOps Enthusiast
 
 ---
 
-⭐ If you found this useful, consider giving the repository a star!
+⭐ If this project helped you, consider starring the repository.
